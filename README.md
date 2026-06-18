@@ -18,19 +18,17 @@ Passionate Senior Full Stack Developer with 7+ years of experience building ente
 - 🌱 Learning Data Engineering, AWS & Machine Learning
 - ⚡ Tech Stack: Angular, JavaScript, TypeScript, Python
 - 🏢 Experience in Enterprise Web Applications
-- 📫 Reach me: **your_email@gmail.com**
+- 📫 Reach me: **abhishek950650@gmail.com**
 
 ### 🌐 Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/abhishek-kumar-engineer)
-
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)](https://github.com/abhishek-kumar-engineer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/abhishek-kumar-engineer) [![Medium](https://img.shields.io/badge/Medium-black?style=flat-square&logo=medium)](https://medium.com/@abhishek-kumar-engineer) [![GitHub](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)](https://github.com/abhishek-kumar-engineer)
 
 </td>
 
 <td>
 
-<img src="./assets/coder.gif" width="400">
+<img align="right" alt="Coding" width="400" src="./me-as-dev.gif">
 
 </td>
 </tr>
